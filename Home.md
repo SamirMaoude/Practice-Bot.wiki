@@ -1,12 +1,12 @@
 Welcome to the Practice Bot wiki!
 
 ## Pages
-* [Commands](https://github.com/kevinjycui/Practice-Bot/wiki/Commands)
-* [Quick Start](https://github.com/kevinjycui/Practice-Bot/wiki/Quick-Start)
-* [Moderation](https://github.com/kevinjycui/Practice-Bot/wiki/Moderation)
-* [Permissions](https://github.com/kevinjycui/Practice-Bot/wiki/Permissions)
-* [Local Setup](https://github.com/kevinjycui/Practice-Bot/wiki/Local-Setup)
-* [Information on Data Collection & Infrastructure](https://github.com/kevinjycui/Practice-Bot/wiki/Information-on-Data-Collection-&-Infrastructure)
+* [Commands](https://github.com/SamirMaoude/Practice-Bot/wiki/Commands)
+* [Quick Start](https://github.com/SamirMaoude/Practice-Bot/wiki/Quick-Start)
+* [Moderation](https://github.com/SamirMaoude/Practice-Bot/wiki/Moderation)
+* [Permissions](https://github.com/SamirMaoude/Practice-Bot/wiki/Permissions)
+* [Local Setup](https://github.com/SamirMaoude/Practice-Bot/wiki/Local-Setup)
+* [Information on Data Collection & Infrastructure](https://github.com/SamirMaoude/Practice-Bot/wiki/Information-on-Data-Collection-&-Infrastructure)
 
 # Practice-Bot
 The all-purpose competitive programming Discord bot!
@@ -16,7 +16,7 @@ Discord to AtCoder/CodeChef/Codeforces/CSES/DMOJ/LeetCode/Szkopuł/TopCoder/WCIP
 [![Discord Bots](https://top.gg/api/widget/status/691416325557452861.svg)](https://top.gg/bot/691416325557452861)
 [![Discord Bots](https://top.gg/api/widget/servers/691416325557452861.svg)](https://top.gg/bot/691416325557452861)
 
-[🍵 Invite me to your server!](https://discord.com/api/oauth2/authorize?client_id=691416325557452861&permissions=402779152&scope=bot)
+[🍵 Invite me to your server!](https://discord.com/api/oauth2/authorize?client_id=862338290580717598&permissions=1544027219&scope=bot)
 
 ---
 
@@ -26,7 +26,7 @@ Support this bot by voting for it [here](https://top.gg/bot/691416325557452861/v
 
 ### February 2021
  * Leetcode bug fix, prevents paid problems from appearing as non-paid
- * Please read [updated security details](https://github.com/kevinjycui/Practice-Bot/blob/master/VERIFICATION.md)
+ * Please read [updated security details](https://github.com/SamirMaoude/Practice-Bot/blob/master/VERIFICATION.md)
 
 ### Januray 2021
  * Random problem parameters for Codeforces now refers to rating rather than points
@@ -39,7 +39,7 @@ Support this bot by voting for it [here](https://top.gg/bot/691416325557452861/v
 
 ### November 2020
  * Added problem support for LeetCode
- * Added some new informational commands. See [commands](https://github.com/kevinjycui/Practice-Bot/wiki/Commands) for more details
+ * Added some new informational commands. See [commands](https://github.com/SamirMaoude/Practice-Bot/wiki/Commands) for more details
 
 ### September 2020
  * Improved contest display
@@ -51,10 +51,10 @@ Support this bot by voting for it [here](https://top.gg/bot/691416325557452861/v
  * Added connection support for Codeforces
  * Added problem support for Szkopuł
  * Added suggested problems
- * Changed some command names. See [commands](https://github.com/kevinjycui/Practice-Bot/wiki/Commands) for more details
+ * Changed some command names. See [commands](https://github.com/SamirMaoude/Practice-Bot/wiki/Commands) for more details
 
 ## Commands
-[Full list of commands here](https://github.com/kevinjycui/Practice-Bot/wiki/Commands)
+[Full list of commands here](https://github.com/SamirMaoude/Practice-Bot/wiki/Commands)
 
 ## Online Judges
 | | Random Problems | Suggested Problems | Contest Notifications | Rating Roles | Account Link | Submission |

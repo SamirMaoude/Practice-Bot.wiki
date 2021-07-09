@@ -27,7 +27,7 @@ $ . env/bin/activate
 
 Next, clone the repository
 ```sh
-(env) $ git clone https://github.com/kevinjycui/Practice-Bot.git
+(env) $ git clone https://github.com/SamirMaoude/Practice-Bot.git
 (env) $ cd Practice-Bot
 ```
 Install the Python dependencies
